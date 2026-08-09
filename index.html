@@ -1,0 +1,801 @@
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dan Driver Plumbing | Trusted Local Plumber in Dunedin, FL</title>
+<meta name="description" content="Dan Driver Plumbing is an owner-operated plumbing contractor in Dunedin, FL, serving Pinellas County. Drain cleaning, toilets, faucets, garbage disposals, water heaters & repairs — same-day service, fair prices. Call (727) 530-4099.">
+<meta name="author" content="Dan Driver Plumbing">
+<meta name="theme-color" content="#12233d">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dan Driver Plumbing | Trusted Local Plumber in Dunedin, FL">
+<meta property="og:description" content="Owner-operated Dunedin plumber serving Pinellas County. Drains, toilets, faucets, disposals, water heaters & repairs. 4.9★ on Google — same-day service, fair prices. Call (727) 530-4099.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://wilsoninnovations.net/dan-driver-plumbing/">
+<meta property="og:image" content="https://wilsoninnovations.net/dan-driver-plumbing/assets/hero.jpg">
+<meta property="og:image:alt" content="Clean modern kitchen with a stainless gooseneck faucet over a marble island">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wilsoninnovations.net/dan-driver-plumbing/assets/hero.jpg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ancizar+Sans:wght@400;500;600;700&family=Ancizar+Serif:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- LocalBusiness structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "Dan Driver Plumbing",
+  "image": "https://wilsoninnovations.net/dan-driver-plumbing/assets/hero.jpg",
+  "telephone": "+1-727-530-4099",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "407 Harris Ct",
+    "addressLocality": "Dunedin",
+    "addressRegion": "FL",
+    "postalCode": "34698",
+    "addressCountry": "US"
+  },
+  "areaServed": ["Dunedin, FL", "Palm Harbor, FL", "Clearwater, FL", "Safety Harbor, FL", "Tarpon Springs, FL", "Pinellas County, FL"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "34"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --navy:#12233d;
+    --navy-deep:#0c1930;
+    --navy-soft:#22375a;
+    --copper:#b0651f;
+    --copper-dark:#8f5015;
+    --copper-hi:#c8792d;
+    --brass:#d9a24e;
+    --gray:#eef1f6;
+    --gray-2:#f6f8fb;
+    --paper:#ffffff;
+    --ink:#1a2334;
+    --muted:#5a6679;
+    --line:rgba(18,35,61,.12);
+    --line-strong:rgba(18,35,61,.2);
+    --shadow:0 20px 46px -22px rgba(12,25,48,.5);
+    --shadow-sm:0 8px 22px -12px rgba(12,25,48,.45);
+    --maxw:1170px;
+    --radius:14px;
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  html,body{overflow-x:clip}
+  body{
+    margin:0;
+    font-family:"Ancizar Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--gray);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  p{margin:0;overflow-wrap:break-word}
+
+  h1,h2,h3,h4{
+    font-family:"Ancizar Serif",Georgia,"Times New Roman",serif;
+    line-height:1.08;
+    margin:0;
+    font-weight:600;
+    color:var(--navy);
+    overflow-wrap:break-word;
+    text-wrap:balance;
+  }
+  h2{font-size:clamp(1.95rem,3.6vw,3.2rem);letter-spacing:-.022em}
+  h3{font-size:1.26rem;line-height:1.18;letter-spacing:-.01em}
+  h1{letter-spacing:-.028em}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:clamp(20px,5vw,42px);padding-right:clamp(20px,5vw,42px)}
+  section{padding-top:clamp(60px,9vw,112px);padding-bottom:clamp(60px,9vw,112px)}
+
+  .eyebrow{
+    font-family:"Ancizar Sans",sans-serif;
+    text-transform:uppercase;
+    letter-spacing:.16em;
+    font-size:.72rem;
+    font-weight:700;
+    color:var(--copper);
+    margin-bottom:14px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--copper);border-radius:2px;flex:none}
+  .sec-head.center .eyebrow{justify-content:center}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:.6em;
+    font-family:"Ancizar Sans",sans-serif;font-weight:600;font-size:1rem;
+    padding:15px 26px;border-radius:11px;
+    text-decoration:none;cursor:pointer;border:0;
+    transition:transform .2s var(--ease), box-shadow .2s var(--ease), background .2s var(--ease);
+    line-height:1.1;min-width:0;position:relative;overflow:hidden;
+  }
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn-primary{background:var(--copper);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-primary:hover{background:var(--copper-dark);transform:translateY(-2px)}
+  .btn-primary::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;
+    background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transition:left .6s var(--ease)}
+  .btn-primary:hover::after{left:130%}
+  .btn-ghost{background:rgba(255,255,255,.10);color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+  .btn .sub{display:block;font-size:.72rem;font-weight:600;letter-spacing:.03em;opacity:.85;line-height:1;margin-top:3px}
+  .btn.stack .txt{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+
+  :focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:6px}
+
+  .skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:12px 18px;z-index:300;border-radius:0 0 10px 0;font-weight:600;text-decoration:none}
+  .skip:focus{left:0}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(238,241,246,.9);
+    backdrop-filter:saturate(140%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:0}
+  .brand .mark{
+    width:44px;height:44px;flex:none;border-radius:12px;
+    background:var(--navy);display:grid;place-items:center;color:var(--brass);
+    box-shadow:inset 0 0 0 1.5px rgba(217,162,78,.35);
+  }
+  .brand .mark svg{width:25px;height:25px}
+  .brand .bt{min-width:0}
+  .brand b{font-family:"Ancizar Serif",serif;font-weight:700;font-size:1.2rem;color:var(--navy);letter-spacing:-.02em;line-height:1.05;display:block}
+  .brand span.tag{display:block;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:3px}
+  .nav-right{display:flex;align-items:center;gap:26px;min-width:0}
+  .nav-links{display:flex;align-items:center;gap:26px}
+  .nav-links a{text-decoration:none;font-weight:500;color:var(--ink);font-size:.95rem}
+  .nav-links a:hover{color:var(--copper)}
+  .call-btn{
+    display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+    background:var(--copper);color:#fff;font-weight:600;
+    padding:10px 17px;border-radius:10px;font-size:.95rem;white-space:nowrap;flex:none;
+    transition:background .2s var(--ease),transform .2s var(--ease);line-height:1.05;
+  }
+  .call-btn:hover{background:var(--copper-dark);transform:translateY(-1px)}
+  .call-btn svg{width:17px;height:17px;flex:none}
+  .call-btn .cn{display:flex;flex-direction:column;line-height:1}
+  .call-btn .cn small{font-size:.63rem;opacity:.9;font-weight:600;letter-spacing:.02em}
+  @media(max-width:900px){.nav-links{display:none}}
+  @media(max-width:600px){
+    .call-btn{padding:11px;gap:0}
+    .call-btn .cn{display:none}
+    .brand b{font-size:1.05rem}
+    .brand .mark{width:40px;height:40px}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;display:flex;align-items:center;color:#fff;overflow:hidden;min-height:clamp(560px,86vh,800px)}
+  .hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;animation:kb 22s var(--ease) forwards}
+  @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      linear-gradient(100deg, rgba(9,20,40,.95) 0%, rgba(9,20,40,.82) 44%, rgba(9,20,40,.4) 100%),
+      linear-gradient(0deg, rgba(9,20,40,.55), rgba(9,20,40,0) 45%);
+  }
+  .hero .wrap{padding-top:70px;padding-bottom:70px}
+  .hero-inner{max-width:720px}
+  .badge{
+    display:inline-flex;align-items:center;gap:9px;
+    background:rgba(217,162,78,.15);border:1px solid rgba(217,162,78,.45);
+    color:var(--brass);font-weight:700;font-size:.73rem;letter-spacing:.11em;text-transform:uppercase;
+    padding:7px 14px;border-radius:999px;
+  }
+  .badge svg{width:15px;height:15px}
+  .hero h1{
+    color:#fff;font-weight:600;
+    font-size:clamp(2.4rem,5.6vw,3.9rem);
+    max-width:19ch;
+    letter-spacing:-.028em;margin:18px 0 0;line-height:1.07;
+  }
+  .hero h1 em{font-style:italic;color:var(--brass)}
+  .hero .sub{font-size:clamp(1.05rem,2.1vw,1.26rem);margin-top:20px;max-width:46ch;color:rgba(255,255,255,.92)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .trust-chip{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:9px 16px;margin-top:28px;
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+    backdrop-filter:blur(6px);border-radius:14px;padding:13px 18px;font-size:.93rem;color:rgba(255,255,255,.92);
+  }
+  .trust-chip .stars{color:var(--brass);letter-spacing:1px}
+  .trust-chip b{font-weight:700}
+  .trust-chip .dot{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.4)}
+
+  /* ---------- Trust bar ---------- */
+  .trust{background:var(--navy-deep);color:#fff;padding:0}
+  .trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding-top:26px;padding-bottom:26px}
+  .trust-item{display:flex;align-items:center;gap:13px;padding:6px 10px;min-width:0}
+  .trust-item svg{width:26px;height:26px;flex:none;color:var(--brass)}
+  .trust-item b{display:block;font-size:1rem;font-weight:600;line-height:1.14;font-family:"Ancizar Serif",serif}
+  .trust-item small{display:block;color:rgba(255,255,255,.72);font-size:.8rem}
+  @media(max-width:760px){.trust .wrap{grid-template-columns:repeat(2,1fr);gap:16px}}
+  @media(max-width:400px){.trust .wrap{grid-template-columns:1fr}}
+
+  /* ---------- Section heads ---------- */
+  .sec-head{max-width:660px;margin-bottom:48px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head p{color:var(--muted);margin-top:16px;font-size:1.08rem}
+
+  /* ---------- Services ---------- */
+  .grid{display:grid;gap:20px}
+  .services .grid{grid-template-columns:repeat(3,1fr)}
+  .card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 28px;box-shadow:var(--shadow-sm);min-width:0;
+    transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s var(--ease);
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line-strong)}
+  .card .ico{
+    width:54px;height:54px;border-radius:13px;display:grid;place-items:center;
+    background:linear-gradient(150deg,var(--navy),var(--navy-soft));color:var(--brass);margin-bottom:18px;
+    box-shadow:inset 0 0 0 1px rgba(217,162,78,.25);
+  }
+  .card .ico svg{width:28px;height:28px}
+  .card h3{margin-bottom:9px}
+  .card p{color:var(--muted);font-size:.98rem}
+  .card ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
+  .card ul li{font-size:.77rem;font-weight:600;color:var(--navy-soft);background:var(--gray-2);border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+  @media(max-width:920px){.services .grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:580px){.services .grid{grid-template-columns:1fr}}
+
+  /* ---------- Why ---------- */
+  .why{background:var(--gray-2)}
+  .why-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:clamp(32px,6vw,72px);align-items:center}
+  .why-copy{min-width:0}
+  .why-media{position:relative;min-width:0}
+  .why-media img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:100%;max-height:540px;object-fit:cover}
+  .why-media .float{
+    position:absolute;left:-12px;bottom:-18px;background:var(--paper);
+    border-radius:14px;padding:15px 20px;box-shadow:var(--shadow);border:1px solid var(--line);
+    display:flex;align-items:center;gap:13px;max-width:calc(100% - 24px);
+  }
+  .why-media .float .yr{font-family:"Ancizar Serif",serif;font-weight:700;font-size:1.9rem;color:var(--copper);line-height:1}
+  .why-media .float small{color:var(--muted);font-size:.8rem;line-height:1.3;display:block}
+  .why-media .float .stars{color:var(--brass);font-size:.85rem;letter-spacing:1px}
+  .why-list{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:2px}
+  .why-list li{display:flex;gap:16px;padding:20px 0;border-top:1px solid var(--line);min-width:0}
+  .why-list li:first-child{border-top:0}
+  .why-list .n{
+    width:46px;height:46px;flex:none;border-radius:12px;background:var(--navy);color:var(--brass);
+    display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(217,162,78,.3);
+  }
+  .why-list .n svg{width:23px;height:23px}
+  .why-list h3{font-size:1.13rem;margin-bottom:5px}
+  .why-list p{color:var(--muted);font-size:.97rem}
+  @media(max-width:840px){.why-grid{grid-template-columns:1fr}.why-media{order:-1;max-width:560px}}
+
+  /* ---------- Tagline divider ---------- */
+  .divider{position:relative;color:#fff;overflow:hidden;text-align:center;padding-top:clamp(56px,8vw,92px);padding-bottom:clamp(56px,8vw,92px)}
+  .divider .bg{position:absolute;inset:0;z-index:-2}
+  .divider .bg img{width:100%;height:100%;object-fit:cover}
+  .divider::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(9,20,40,.9),rgba(9,20,40,.92))}
+  .divider .kicker{font-family:"Ancizar Sans";text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:700;color:var(--brass);margin-bottom:16px}
+  .divider .flush{
+    font-family:"Ancizar Serif",serif;font-style:italic;font-weight:600;color:#fff;
+    font-size:clamp(1.7rem,4.6vw,3rem);line-height:1.12;letter-spacing:-.02em;margin:0 auto;max-width:20ch;
+  }
+  .divider .flush b{color:var(--brass);font-style:italic;font-weight:600}
+  .divider small{display:block;margin-top:18px;color:rgba(255,255,255,.7);font-size:.9rem;letter-spacing:.02em}
+
+  /* ---------- Work / gallery ---------- */
+  .work .sec-head{margin-bottom:44px}
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .gallery figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);aspect-ratio:3/4;min-width:0}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .55s var(--ease)}
+  .gallery figure:hover img{transform:scale(1.06)}
+  .gallery figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;
+    font-size:.88rem;font-weight:600;color:#fff;
+    background:linear-gradient(0deg,rgba(9,20,40,.86),rgba(9,20,40,0));
+  }
+  @media(max-width:820px){.gallery{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:440px){.gallery{grid-template-columns:1fr}.gallery figure{aspect-ratio:4/3}}
+
+  /* ---------- Testimonials ---------- */
+  .quotes{background:var(--gray-2)}
+  .quotes .grid{grid-template-columns:repeat(3,1fr)}
+  .quote{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 26px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:14px;min-width:0;
+  }
+  .quote .stars{color:var(--brass);letter-spacing:2px;font-size:1.05rem}
+  .quote blockquote{margin:0;font-size:1rem;color:var(--ink);line-height:1.6}
+  .quote figcaption{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:.92rem}
+  .quote .av{
+    width:42px;height:42px;flex:none;border-radius:50%;background:var(--navy);color:var(--brass);
+    display:grid;place-items:center;font-weight:700;font-family:"Ancizar Serif",serif;font-size:1.05rem;
+  }
+  .quote figcaption b{font-weight:600;display:block;line-height:1.2}
+  .quote figcaption span.role{color:var(--muted);font-size:.8rem}
+  @media(max-width:920px){.quotes .grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:620px){.quotes .grid{grid-template-columns:1fr}}
+
+  /* ---------- Area / contact ---------- */
+  .area-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,52px);align-items:stretch}
+  .area-grid>*{min-width:0}
+  .addr-card{
+    background:var(--navy);color:#fff;border-radius:var(--radius);padding:clamp(28px,4vw,42px);
+    box-shadow:var(--shadow);position:relative;overflow:hidden;display:flex;flex-direction:column;
+  }
+  .addr-card h3{color:#fff;font-size:1.5rem;margin-bottom:6px}
+  .addr-card>p{color:rgba(255,255,255,.82)}
+  .pin{display:flex;gap:14px;align-items:flex-start;margin-top:22px}
+  .pin svg{width:26px;height:26px;flex:none;color:var(--brass);margin-top:2px}
+  .pin address{font-style:normal;line-height:1.55}
+  .pin address a{color:var(--brass);text-decoration:none;font-weight:600}
+  .pin address a:hover{text-decoration:underline}
+  .addr-card .maparea{
+    margin-top:24px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+    background:
+      radial-gradient(circle at 34% 44%, rgba(217,162,78,.22), transparent 46%),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.05) 0 1px, transparent 1px 26px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 1px, transparent 1px 26px),
+      var(--navy-deep);
+    height:150px;position:relative;
+  }
+  .maparea .dot{position:absolute;left:50%;top:54%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:4px}
+  .maparea .dot svg{width:34px;height:34px;color:var(--brass);filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+  .maparea .dot b{font-size:.76rem;color:#fff;background:rgba(9,20,40,.72);padding:2px 8px;border-radius:6px;white-space:nowrap;font-family:"Ancizar Sans"}
+  .info-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(26px,4vw,40px);box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
+  .avail{
+    display:flex;align-items:center;gap:14px;background:linear-gradient(150deg,var(--navy),var(--navy-soft));color:#fff;
+    border-radius:12px;padding:18px 20px;
+  }
+  .avail svg{width:30px;height:30px;flex:none;color:var(--brass)}
+  .avail b{font-family:"Ancizar Serif",serif;font-size:1.3rem;line-height:1.05;display:block}
+  .avail small{color:rgba(255,255,255,.8);font-size:.84rem}
+  .info-card .lead{color:var(--muted);margin-top:20px;font-size:1rem}
+  .callrow{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{background:var(--navy-deep);transform:translateY(-2px)}
+  .areas-served{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+  .areas-served span{background:var(--gray-2);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:.82rem;color:var(--muted);font-weight:500}
+  @media(max-width:840px){.area-grid{grid-template-columns:1fr}}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{position:relative;color:#fff;text-align:center;overflow:hidden}
+  .cta-band .bg{position:absolute;inset:0;z-index:-2}
+  .cta-band .bg img{width:100%;height:100%;object-fit:cover}
+  .cta-band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(9,20,40,.9),rgba(9,20,40,.93))}
+  .cta-band h2{color:#fff;font-size:clamp(2rem,4.6vw,3.2rem)}
+  .cta-band p{color:rgba(255,255,255,.86);font-size:1.1rem;margin:16px auto 0;max-width:48ch}
+  .cta-band .btn{margin-top:30px;font-size:1.1rem;padding:18px 34px}
+  .cta-phone{display:inline-block;font-family:"Ancizar Serif",serif;font-size:clamp(1.7rem,4vw,2.4rem);margin-top:20px;color:var(--brass);text-decoration:none}
+  .cta-phone:hover{text-decoration:underline}
+  .cta-band .free{margin-top:14px;font-size:.9rem;color:rgba(255,255,255,.72);letter-spacing:.04em}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:var(--navy-deep);color:rgba(255,255,255,.82);padding-top:64px;padding-bottom:56px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px}
+  .foot-grid>*{min-width:0}
+  .foot-brand .brand b{color:#fff}
+  .foot-brand .brand .tag{color:rgba(255,255,255,.5)}
+  .foot-flush{font-family:"Ancizar Serif",serif;font-style:italic;font-weight:500;color:var(--brass);font-size:1.14rem;margin-top:20px;line-height:1.3}
+  .foot-brand p.desc{margin-top:12px;max-width:34ch;font-size:.92rem;color:rgba(255,255,255,.62)}
+  footer.site h4{font-family:"Ancizar Sans",sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:.74rem;color:rgba(255,255,255,.55);margin:0 0 14px;font-weight:700}
+  footer.site a{color:rgba(255,255,255,.85);text-decoration:none}
+  footer.site a:hover{color:#fff;text-decoration:underline}
+  .foot-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.93rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.83rem;color:rgba(255,255,255,.55)}
+  .foot-bottom a{color:rgba(255,255,255,.72)}
+  @media(max-width:720px){.foot-grid{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}}
+  @media(max-width:460px){.foot-grid{grid-template-columns:1fr}}
+
+  /* ---------- Reveal (per design system) ---------- */
+  .js .reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
+  .js .reveal.in{opacity:1;transform:none;filter:none}
+  .js .reveal.d1{transition-delay:.1s}
+  .js .reveal.d2{transition-delay:.2s}
+  .js .reveal.d3{transition-delay:.3s}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .js .reveal{opacity:1;transform:none;filter:none;transition:none}
+    .hero-bg img{animation:none}
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Dan Driver Plumbing home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l3 3-2.5 2.5L11.5 6.5 14 4Z"/><path d="M12.5 8.5 6 15v3h3l6.5-6.5"/><path d="M4 20h6"/><path d="M17.5 6.5 20 4"/></svg>
+      </span>
+      <span class="bt"><b>Dan Driver Plumbing</b><span class="tag">Dunedin, FL &middot; Plumbing Contractor</span></span>
+    </a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="call-btn" href="tel:+17275304099" aria-label="Call Dan Driver Plumbing at (727) 530-4099">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+        <span class="cn">(727) 530-4099<small>Tap to call</small></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/hero.jpg" alt="" fetchpriority="high">
+    </div>
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          Owner-Operated &middot; Dunedin, FL
+        </span>
+        <h1>Honest plumbing for Dunedin, done <em>right the first time.</em></h1>
+        <p class="sub">From leaky faucets and running toilets to garbage disposals and water heaters, Dan Driver Plumbing shows up on time, comes prepared, and leaves the job clean &mdash; at a price that's fair.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary stack" href="tel:+17275304099">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+            <span class="txt">Call (727) 530-4099<span class="sub">Same-day service available</span></span>
+          </a>
+          <a class="btn btn-ghost" href="#services">See Our Services</a>
+        </div>
+        <div class="trust-chip">
+          <span><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4.9</b> &middot; 34 Google reviews</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>Serving Dunedin &amp; Pinellas County</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST BAR ============ -->
+  <section class="trust" aria-label="Why Dunedin trusts Dan Driver Plumbing">
+    <div class="wrap">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.9 6 6.6.6-5 4.4 1.5 6.4L12 16.5 6 19.4l1.5-6.4-5-4.4L9 8Z"/></svg>
+        <div><b>4.9 &#9733; on Google</b><small>From 34 reviews</small></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V5Z"/><path d="M9 12l2 2 4-4"/></svg>
+        <div><b>Owner-Operated</b><small>Local &amp; accountable</small></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <div><b>Same-Day Service</b><small>Fast on urgent calls</small></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h13V6H3z"/><path d="M16 8h3l2 3v2h-5z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg>
+        <div><b>Fully-Stocked Trucks</b><small>Parts &amp; tools on board</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What we do</p>
+        <h2 id="services-h">One local plumber for the whole house.</h2>
+        <p>From a stubborn clog to a fixture swap or a water heater, Dan Driver Plumbing handles the residential plumbing Dunedin homes and condos need &mdash; diagnosed clearly and fixed to last.</p>
+      </div>
+      <div class="grid">
+
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v6a4 4 0 0 0 4 4h6"/><path d="M14 10h6v6a4 4 0 0 1-4 4H8"/><path d="M14 7v6"/><path d="M17 7v6"/></svg></div>
+          <h3>Drain &amp; Clog Clearing</h3>
+          <p>Backed-up sinks, slow tubs and blocked drains cleared fast &mdash; so water goes where it should and stays that way.</p>
+          <ul><li>Kitchen &amp; bath drains</li><li>Slow &amp; blocked lines</li><li>Snaking</li></ul>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12v2a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5Z"/><path d="M8 12V6a2 2 0 0 1 2-2h1"/><path d="M11 4a2 2 0 1 1 3 1.7"/><path d="M9 19l-1 2M15 19l1 2"/></svg></div>
+          <h3>Toilet Repair &amp; Replacement</h3>
+          <p>Running, leaking or worn-out toilets repaired or swapped for new &mdash; often the same day you call, with the parts already on the truck.</p>
+          <ul><li>Repairs &amp; rebuilds</li><li>New installs</li><li>Leaks &amp; runs</li></ul>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h6v-2a3 3 0 0 1 3-3h0a3 3 0 0 0 3-3V5"/><path d="M15 3h4v4h-4z"/><path d="M6 18v3"/><path d="M9 18v3"/></svg></div>
+          <h3>Faucets, Sinks &amp; Fixtures</h3>
+          <p>Dripping faucets, tired fixtures and new sinks &mdash; supplied, installed and sealed clean so everything works and looks the part.</p>
+          <ul><li>Faucet repair &amp; swap</li><li>Sink installs</li><li>Fixture upgrades</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 5H9Z"/><path d="M7 8h10l-1 8a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3Z"/><path d="M12 12v3"/></svg></div>
+          <h3>Garbage Disposals</h3>
+          <p>Jammed or dead disposal? We diagnose it, repair it or install a new unit &mdash; efficiently and cleaned up before we go.</p>
+          <ul><li>Repair &amp; replace</li><li>New installs</li><li>Jams &amp; leaks</li></ul>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="4"/><path d="M10 3V2"/><path d="M14 3V2"/><path d="M10 11h4"/><circle cx="12" cy="15.5" r="1.6"/></svg></div>
+          <h3>Water Heaters</h3>
+          <p>No hot water? We repair and replace tank and tankless water heaters so your showers and sinks are back to warm.</p>
+          <ul><li>Repair &amp; replace</li><li>Tank &amp; tankless</li><li>New installation</li></ul>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5a3.5 3.5 0 0 0-4.8 4.8l-6 6a1.6 1.6 0 0 0 2.3 2.3l6-6a3.5 3.5 0 0 0 4.8-4.8l-2.2 2.2-2-2 2.1-2.5Z"/></svg></div>
+          <h3>Leaks &amp; General Repairs</h3>
+          <p>Pinhole leaks, worn valves, bathroom repairs and the odd jobs on your list &mdash; explained plainly and fixed the right way.</p>
+          <ul><li>Leak repair</li><li>Valves &amp; supply lines</li><li>Bathroom plumbing</li></ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY ============ -->
+  <section class="why" id="why" aria-labelledby="why-h">
+    <div class="wrap why-grid">
+      <div class="why-copy reveal">
+        <p class="eyebrow">Why Dunedin calls Dan Driver</p>
+        <h2 id="why-h">A plumber who answers, shows up, and does it right.</h2>
+        <p style="color:var(--muted);margin-top:16px;font-size:1.06rem">Ask around Dunedin and the story is the same: someone who picks up the phone, arrives when he says he will, and treats your home with respect. That's earned Dan Driver Plumbing a 4.9-star rating across 34 Google reviews.</p>
+        <ul class="why-list">
+          <li>
+            <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <div><h3>Answers the phone &amp; comes same day</h3><p>Customers tell us they called and were fit in the same day &mdash; on time and ready to work, not left waiting for a window that never comes.</p></div>
+          </li>
+          <li>
+            <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h13V6H3z"/><path d="M16 8h3l2 3v2h-5z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg></span>
+            <div><h3>Shows up prepared</h3><p>Reviewers mention having all the parts and tools right there on the truck &mdash; even a replacement garbage disposal &mdash; so the job gets finished in one visit.</p></div>
+          </li>
+          <li>
+            <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><h3>Clean work, fair price</h3><p>Efficient, tidy and reasonable &mdash; one customer even had a wall patched so perfectly you'd never know there'd been a repair. Fair rates, explained up front.</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="why-media reveal d1">
+        <img src="assets/why.jpg" loading="lazy" alt="Marble bathtub surround with soap dispensers below a warm tiled wall and round mirror">
+        <div class="float">
+          <span class="yr">4.9&#9733;</span>
+          <div><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><small>34 Google reviews<br>in and around Dunedin</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TAGLINE DIVIDER ============ -->
+  <section class="divider" aria-label="Our promise">
+    <div class="bg" aria-hidden="true"><img loading="lazy" src="assets/pipes.jpg" alt=""></div>
+    <div class="wrap">
+      <p class="kicker">The Dan Driver way</p>
+      <p class="flush">"Fast, friendly, competent &mdash; and <b>reasonable.</b>"</p>
+      <small>Owner-operated plumbing in Dunedin, FL &mdash; serving Pinellas County.</small>
+    </div>
+  </section>
+
+  <!-- ============ WORK / GALLERY ============ -->
+  <section class="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">The fixtures we keep flowing</p>
+        <h2 id="work-h">Kitchens, baths &amp; the plumbing behind them.</h2>
+        <p>From the faucets and fixtures you see every day to the lines behind the wall, we keep Dunedin homes running &mdash; and leave the space clean.</p>
+      </div>
+      <div class="gallery">
+        <figure class="reveal"><img loading="lazy" src="assets/shower.jpg" alt="Clean white-tiled walk-in shower with a chrome shower and handheld fixture"><figcaption>Showers &amp; fixtures</figcaption></figure>
+        <figure class="reveal d1"><img loading="lazy" src="assets/vanity.jpg" alt="Bathroom vanity with a white vessel sink, brass faucet and framed mirror"><figcaption>Vanities &amp; sinks</figcaption></figure>
+        <figure class="reveal d2"><img loading="lazy" src="assets/bathroom.jpg" alt="Full bright bathroom with a toilet, glass walk-in shower and floating vanity"><figcaption>Full bathroom plumbing</figcaption></figure>
+        <figure class="reveal d3"><img loading="lazy" src="assets/tub.jpg" alt="Freestanding soaking tub by a large window in a bright bathroom"><figcaption>Tubs &amp; supply lines</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="quotes" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">From our Google reviews</p>
+        <h2 id="rev-h">Dunedin neighbors, in their own words.</h2>
+        <p>A few of the reviews behind our 4.9-star rating on Google &mdash; from real Dan Driver Plumbing customers.</p>
+      </div>
+      <div class="grid">
+
+        <figure class="quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"We noticed a problem with both toilets this morning. We called and they fit us in the same day. He arrived on time, had all the parts he needed, and fixed both toilets in about an hour. Fast, friendly, competent and reasonable."</blockquote>
+          <figcaption><span class="av" aria-hidden="true">A</span><span><b>Andrea B.</b><span class="role">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="quote reveal d1">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"I've used Dan Driver Plumbing many times now, and always been happy. They are responsive, get out quickly when it's urgent, and offer affordable options. I always feel like I've gotten good work at a good value."</blockquote>
+          <figcaption><span class="av" aria-hidden="true">D</span><span><b>Duane D.</b><span class="role">Repeat customer</span></span></figcaption>
+        </figure>
+
+        <figure class="quote reveal d2">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"Casey was able to come by the same day I called. He diagnosed and replaced our dead garbage disposal for a reasonable price &mdash; he had all the tools and a replacement in his truck. Efficient, clean and friendly."</blockquote>
+          <figcaption><span class="av" aria-hidden="true">G</span><span><b>Gene E.</b><span class="role">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"Master bathroom sink repairs and fixture replacements &mdash; completed to our total satisfaction, timely and at a very reasonable price. Christian is a top-notch professional who explained everything and cleaned up after."</blockquote>
+          <figcaption><span class="av" aria-hidden="true">D</span><span><b>Douglas K.</b><span class="role">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="quote reveal d1">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"They answered the phone right away and came out right on time. Professional and really nice, clean job. They had to put a hole in the wall and patched it perfectly &mdash; plus the rate was better than others. Definitely will use them again."</blockquote>
+          <figcaption><span class="av" aria-hidden="true">B</span><span><b>Babs</b><span class="role">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="quote reveal d2" style="background:var(--navy);color:#fff;border-color:transparent;justify-content:center;align-items:flex-start">
+          <div class="stars" aria-hidden="true" style="color:var(--brass)">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote style="color:#fff;font-family:'Ancizar Serif',serif;font-size:1.35rem;line-height:1.25">Rated <strong>4.9 out of 5</strong> across <strong>34</strong> Google reviews.</blockquote>
+          <figcaption style="color:rgba(255,255,255,.8)"><span>Responsive, reasonable, and done right.</span></figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AREA / CONTACT ============ -->
+  <section id="contact" aria-labelledby="area-h">
+    <div class="wrap">
+      <div class="sec-head reveal" style="margin-bottom:42px">
+        <p class="eyebrow">Contact &amp; service area</p>
+        <h2 id="area-h">Serving Dunedin &amp; Pinellas County.</h2>
+      </div>
+      <div class="area-grid">
+
+        <div class="addr-card reveal">
+          <h3>Dan Driver Plumbing</h3>
+          <p>Owner-operated plumbing based in Dunedin, Florida.</p>
+          <div class="pin">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <address>
+              407 Harris Ct<br>
+              Dunedin, FL 34698<br>
+              <a href="tel:+17275304099">(727) 530-4099</a>
+            </address>
+          </div>
+          <div class="maparea" role="img" aria-label="Map showing Dan Driver Plumbing based in Dunedin, FL">
+            <div class="dot"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><b>Dunedin, FL</b></div>
+          </div>
+        </div>
+
+        <div class="info-card reveal d1">
+          <div class="avail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+            <span><b>Call for availability</b><small>The fastest way to book your job</small></span>
+          </div>
+          <p class="lead">Give us a call to check availability and schedule your repair &mdash; many jobs can be handled the same day. Tell us what's going on and we'll come prepared to fix it.</p>
+          <div class="callrow">
+            <a class="btn btn-primary" href="tel:+17275304099">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+              Call (727) 530-4099
+            </a>
+            <a class="btn btn-navy" href="sms:+17275304099">Text Us</a>
+          </div>
+          <p class="eyebrow" style="margin:26px 0 0">Areas we serve</p>
+          <div class="areas-served">
+            <span>Dunedin</span><span>Palm Harbor</span><span>Clearwater</span><span>Safety Harbor</span><span>Ozona</span><span>Crystal Beach</span><span>Tarpon Springs</span><span>Pinellas County</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section class="cta-band" aria-labelledby="cta-h">
+    <div class="bg" aria-hidden="true"><img loading="lazy" src="assets/hero.jpg" alt=""></div>
+    <div class="wrap">
+      <h2 id="cta-h">Got a plumbing problem? Call Dan Driver.</h2>
+      <p>Whether it's a leaky faucet, a dead disposal or a job you've been putting off, we answer the phone, show up prepared, and do honest work at a fair price.</p>
+      <a class="btn btn-primary" href="tel:+17275304099">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+        Call for Service
+      </a>
+      <a class="cta-phone" href="tel:+17275304099">(727) 530-4099</a>
+      <p class="free">Owner-operated &middot; Same-day service available &middot; Serving Dunedin &amp; Pinellas County</p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l3 3-2.5 2.5L11.5 6.5 14 4Z"/><path d="M12.5 8.5 6 15v3h3l6.5-6.5"/><path d="M4 20h6"/><path d="M17.5 6.5 20 4"/></svg>
+          </span>
+          <span class="bt"><b>Dan Driver Plumbing</b><span class="tag">Dunedin, FL &middot; Plumbing Contractor</span></span>
+        </div>
+        <p class="foot-flush">"Fast, friendly, competent &mdash; and reasonable."</p>
+        <p class="desc">Owner-operated plumbing repair and installation trusted across Dunedin &amp; Pinellas County.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+17275304099">(727) 530-4099</a></li>
+          <li>407 Harris Ct<br>Dunedin, FL 34698</li>
+          <li>Call for availability</li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Drain &amp; Clog Clearing</a></li>
+          <li><a href="#services">Toilets &amp; Fixtures</a></li>
+          <li><a href="#services">Faucets &amp; Sinks</a></li>
+          <li><a href="#services">Garbage Disposals</a></li>
+          <li><a href="#services">Water Heaters &amp; Repairs</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="yr">2026</span> Dan Driver Plumbing. All rights reserved.</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Enable JS-only reveal styling
+  document.documentElement.classList.add('js');
+
+  // Current year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Scroll reveal — pre-trigger (rootMargin bottom +12%) so elements settle as they rise
+  (function(){
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var els = document.querySelectorAll('.reveal');
+    if(reduce || !('IntersectionObserver' in window)){
+      els.forEach(function(el){ el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:0, rootMargin:'0px 0px 12% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+
+    // Momentum-scroll safety sweep — reveal anything already in view
+    function sweep(){
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      els.forEach(function(el){
+        if(el.classList.contains('in')) return;
+        var r = el.getBoundingClientRect();
+        if(r.top < vh*1.12 && r.bottom > 0){ el.classList.add('in'); io.unobserve(el); }
+      });
+    }
+    window.addEventListener('scroll', sweep, {passive:true});
+    window.addEventListener('load', sweep);
+    setTimeout(sweep, 1200);
+  })();
+</script>
